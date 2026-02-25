@@ -1,8 +1,8 @@
 ## Olá! Sou a GABRIELA MAROTTI
 
-- 🎓 Estudante de Engenharia de Software (1º semestre)
-- 💻 Apaixonada por Cibersegurança
-- 🎯 Buscando oportunidades de estágio para aplicar e expandir meus conhecimentos
+- 🎓 Estudante de Engenharia de Software (3º semestre)
+- 💻 Atuando em Suporte Tecnico
+- 🎯 Expandindo meus conhecimentos
 
 ##
 
@@ -13,10 +13,6 @@
 </div>
 
 ##
-
-<div style="display: inline_block"><br>
-  <img align="right" height="100cm" alt="Gabi"  src="https://s8.ezgif.com/tmp/ezgif-83531ee11f65ab.gif">
-</div>
 
 <div>
   <a href="https://www.instagram.com/gabiimarotti/" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" target="_blank"></a>
