@@ -1,7 +1,7 @@
 ## Olá! Sou a GABRIELA MAROTTI
 
-- 🎓 Estudante de Engenharia de Software (3º semestre)
-- 💻 Atuando em Suporte Tecnico
+- 🎓 Estudante de Engenharia de Software (4º semestre)
+- 💻 Atuando em Suporte Técnico
 - 🎯 Expandindo meus conhecimentos
 
 ##
