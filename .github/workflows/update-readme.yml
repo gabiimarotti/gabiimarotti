@@ -1,21 +1,21 @@
-name: Atualizar RPG Status do Perfil
+name: Atualizar README e Snake de Contribuições
 
 on:
   schedule:
-    - cron: '0 9 * * *' # Todo dia às 06:00 (BRT)
+    - cron: '0 9 * * *' # Diariamente às 06:00 (BRT)
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update-readme:
+  update-recent-activity:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout do repositório
         uses: actions/checkout@v4
 
-      - name: Atualizar XP/Nível e Daily Log no README
+      - name: Atualizar seção de Atividade Recente no README
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -25,54 +25,65 @@ jobs:
           async function run() {
             const username = 'gabiimarotti';
             const headers = {
-              'User-Agent': 'gabiimarotti-rpg-readme',
+              'User-Agent': 'gabiimarotti-profile-updater',
               ...(process.env.GH_TOKEN ? { Authorization: `Bearer ${process.env.GH_TOKEN}` } : {})
             };
 
-            const [userRes, reposRes] = await Promise.all([
-              fetch(`https://api.github.com/users/${username}`, { headers }),
-              fetch(`https://api.github.com/users/${username}/repos?per_page=100`, { headers })
-            ]);
-
-            if (!userRes.ok || !reposRes.ok) {
-              throw new Error(`Falha na API do GitHub: ${userRes.status} / ${reposRes.status}`);
+            const res = await fetch(`https://api.github.com/users/${username}/events/public?per_page=30`, { headers });
+            if (!res.ok) {
+              throw new Error(`Falha ao consultar eventos do GitHub: ${res.status}`);
             }
 
-            const user = await userRes.json();
-            const repos = await reposRes.json();
-            const stars = repos.reduce((sum, r) => sum + (r.stargazers_count || 0), 0);
+            const events = await res.json();
+            const items = [];
+            const seen = new Set();
 
-            const exp = 5000 + (user.public_repos * 1250) + (stars * 500) + (user.followers * 300);
-            const level = Math.floor(exp / 2500) + 1;
-            const formattedExp = exp.toLocaleString('en-US');
+            for (const ev of events) {
+              if (items.length >= 4) break;
+              const repo = ev.repo?.name || '';
+              if (!repo || /frontend/i.test(repo)) continue;
+              const repoUrl = `https://github.com/${repo}`;
+              const date = (ev.created_at || '').slice(0, 10);
+              let line = null;
 
-            const statsBlock = [
-              '<!-- RPG-STATS:START -->',
-              `> ⚔️ **Gabriela Marotti dos Santos** (\`@gabiimarotti\`) · **Nível ${level}** · \`EXP: ${formattedExp} XP\` · **Engenharia de Software (UniCesumar - 4º sem.)** · **Suporte Técnico N2 (InnerClass / Eklesia)**`,
-              '<!-- RPG-STATS:END -->'
+              if (ev.type === 'PushEvent') {
+                const commits = ev.payload?.size || ev.payload?.commits?.length || 1;
+                line = `- 🔧 **${date}** — Contribuição em [${repo}](${repoUrl}) (${commits} commit${commits > 1 ? 's' : ''}).`;
+              } else if (ev.type === 'PullRequestEvent' && ev.payload?.pull_request) {
+                const action = ev.payload.action === 'closed' && ev.payload.pull_request.merged ? 'Merged PR' : `PR (${ev.payload.action})`;
+                line = `- 🔀 **${date}** — ${action} em [${repo}](${repoUrl}).`;
+              } else if (ev.type === 'CreateEvent' && ev.payload?.ref_type === 'repository') {
+                line = `- 📦 **${date}** — Novo repositório criado: [${repo}](${repoUrl}).`;
+              } else if (ev.type === 'PublicEvent') {
+                line = `- 🌐 **${date}** — Repositório publicado: [${repo}](${repoUrl}).`;
+              } else if (ev.type === 'ReleaseEvent' && ev.payload?.release) {
+                line = `- 🏷️ **${date}** — Release \`${ev.payload.release.tag_name}\` em [${repo}](${repoUrl}).`;
+              }
+
+              if (line && !seen.has(`${ev.type}:${repo}:${date}`)) {
+                seen.add(`${ev.type}:${repo}:${date}`);
+                items.push(line);
+              }
+            }
+
+            items.push('- 🎙️ **PapoTech:** Produção e condução de conversas sobre engenharia de software, carreira e tecnologia.');
+
+            const block = [
+              '<!-- RECENT_ACTIVITY:START -->',
+              ...items,
+              '<!-- RECENT_ACTIVITY:END -->'
             ].join('\n');
 
-            const tips = [
-              'Automatize tudo o que você precisar explicar ou executar mais de duas vezes.',
-              'Um bom log de erro vale mais do que dez palpites em produção.',
-              'Modelagem relacional limpa economiza horas de refatoração no backend.',
-              'Documentar um fluxo no suporte N2 evita o mesmo chamado dez vezes.',
-              'Commits atômicos e mensagens claras são o melhor save point do projeto.'
-            ];
+            const readmePath = 'README.md';
+            const readme = fs.readFileSync(readmePath, 'utf8');
+            const updated = readme.replace(
+              /<!-- RECENT_ACTIVITY:START -->[\s\S]*?<!-- RECENT_ACTIVITY:END -->/,
+              block
+            );
 
-            const dayOfYear = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
-            const dailyTip = tips[dayOfYear % tips.length];
-
-            const tipBlock = [
-              '<!-- DAILY-TIP:START -->',
-              `> 💡 **Daily Log:** \`${dailyTip}\``,
-              '<!-- DAILY-TIP:END -->'
-            ].join('\n');
-
-            let readme = fs.readFileSync('README.md', 'utf8');
-            readme = readme.replace(/<!-- RPG-STATS:START -->[\s\S]*?<!-- RPG-STATS:END -->/, statsBlock);
-            readme = readme.replace(/<!-- DAILY-TIP:START -->[\s\S]*?<!-- DAILY-TIP:END -->/, tipBlock);
-            fs.writeFileSync('README.md', readme, 'utf8');
+            if (updated !== readme) {
+              fs.writeFileSync(readmePath, updated, 'utf8');
+            }
           }
 
           run().catch((err) => {
@@ -81,9 +92,28 @@ jobs:
           });
           EOF
 
-      - name: Commit e push das alterações
+      - name: Commit e push das atualizações no README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --cached --quiet || (git commit -m "chore: atualizar XP RPG e Daily Log" && git push)
+          git diff --cached --quiet || (git commit -m "chore: atualizar atividade recente no README" && git push)
+
+  generate-snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Gerar gráfico snake de contribuições
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: gabiimarotti
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publicar SVGs na branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
