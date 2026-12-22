@@ -1,14 +1,12 @@
-<div align="center">
-  <img src="./assets/banner.png" alt="Banner pixel art — BEM-VINDO AO MEU PERFIL!" width="100%" />
+<img align="right" src="./assets/welcome.gif" alt="Ilustração animada em pixel art de Gabriela Marotti programando" width="140" />
 
-  <h1>BEM-VINDO AO MEU PERFIL!</h1>
+# BEM-VINDO AO MEU PERFIL!
 
-  <p>
-    <strong>Estudante de Engenharia de Software (UniCesumar)</strong> |
-    <strong>Suporte Técnico N2 (InnerClass/Eklesia)</strong> |
-    <strong>Embaixadora Estudantil Google 2026</strong>
-  </p>
-</div>
+**Estudante de Engenharia de Software (UniCesumar)** | **Suporte Técnico N2 (InnerClass/Eklesia)** | **Embaixadora Estudantil Google 2026**
+
+Foco em **Backend**, **Dados**, **CLI**, **Automação**, **IA aplicada** e **Engenharia de Software**.
+
+<br clear="right" />
 
 ---
 
@@ -53,12 +51,12 @@
 ## Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gabiimarotti&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de gabiimarotti" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabiimarotti&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas no GitHub por gabiimarotti" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gabiimarotti&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br&card_width=450&hide=issues&line_height=24" alt="Estatísticas do GitHub de gabiimarotti" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabiimarotti&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br&card_width=450" alt="Linguagens mais usadas no GitHub por gabiimarotti" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=gabiimarotti&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub de gabiimarotti" width="60%" />
+  <img src="https://streak-stats.demolab.com/?user=gabiimarotti&theme=tokyonight&hide_border=true&locale=pt_BR&card_width=912&card_height=165" alt="Sequência de contribuições no GitHub de gabiimarotti" width="99%" />
 </p>
 
 ---
