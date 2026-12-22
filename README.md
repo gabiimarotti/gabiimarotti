@@ -77,9 +77,8 @@
 ## Atividade Recente
 
 <!-- RECENT_ACTIVITY:START -->
+- 🌐 **2026-12-21** — Repositório publicado: [gabiimarotti/elo-cuidado](https://github.com/gabiimarotti/elo-cuidado).
 - 🎙️ **PapoTech:** Produção e condução de conversas sobre engenharia de software, carreira e tecnologia.
-- ⚙️ **InnerClass / Eklesia:** Sustentação técnica N2, automações operacionais e documentação técnica.
-- 📦 **GitHub:** Evolução contínua de projetos em backend, modelagem de dados, CLI e IA aplicada.
 <!-- RECENT_ACTIVITY:END -->
 
 ---
