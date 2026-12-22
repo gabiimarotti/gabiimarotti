@@ -1,13 +1,10 @@
 <div align="center">
-  <h1>
-    <strong>BEM-VINDO AO MEU PERFIL!</strong>
-    <img src="./assets/puppy.gif" alt="Cachorrinho em pixel art animado" width="52" />
-  </h1>
+  <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/title-light.svg" /><img src="./assets/title-dark.svg" alt="BEM-VINDO AO MEU PERFIL!" height="72" /></picture>&nbsp;<img src="./assets/puppy.gif" alt="Cachorrinho em pixel art animado" height="66" /></p>
 
   <p>
-    <strong>Estudante de Engenharia de Software (UniCesumar)</strong> &nbsp;|&nbsp; <strong>Suporte&nbsp;Técnico&nbsp;N2&nbsp;(Eklesia)</strong>
+    Estudante de Engenharia de Software (UniCesumar) &nbsp;|&nbsp; Suporte&nbsp;Técnico&nbsp;N2&nbsp;(Eklesia)
     <br />
-    <strong>Embaixadora&nbsp;Estudantil&nbsp;Google&nbsp;2026</strong>
+    Embaixadora&nbsp;Estudantil&nbsp;Google&nbsp;2026
   </p>
 </div>
 
