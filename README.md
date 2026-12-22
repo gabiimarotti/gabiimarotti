@@ -25,19 +25,6 @@
   </a>
 </p>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/gabriela-marotti-4a5468284/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/gabiimarotti/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://github.com/gabiimarotti?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub_Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios no GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/Google_Student_Ambassador-2026_(Grupo_5)-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Embaixadora Estudantil do Google 2026 (Grupo 5)" />
-</div>
-
 ---
 
 ### 💻 Comandos Interativos
