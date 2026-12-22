@@ -48,7 +48,7 @@ jobs:
 
             const statsBlock = [
               '<!-- RPG-STATS:START -->',
-              `> ⚔️ **Status Atual:** \`Nível ${level}\` · \`EXP: ${formattedExp} XP\` · \`Google Student Ambassador 2026 (Grupo 5)\``,
+              `> ⚔️ **Gabriela Marotti dos Santos** (\`@gabiimarotti\`) · **Nível ${level}** · \`EXP: ${formattedExp} XP\` · **Engenharia de Software (UniCesumar - 4º sem.)** · **Suporte Técnico N2 (InnerClass / Eklesia)**`,
               '<!-- RPG-STATS:END -->'
             ].join('\n');
 
