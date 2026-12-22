@@ -5,9 +5,9 @@
   </h1>
 
   <p>
-    <sub>
-      Estudante de Engenharia de Software (UniCesumar) &nbsp;|&nbsp; Suporte Técnico N2 (InnerClass/Eklesia) &nbsp;|&nbsp; Embaixadora Estudantil Google 2026
-    </sub>
+    <strong>Estudante de Engenharia de Software (UniCesumar)</strong> &nbsp;|&nbsp; <strong>Suporte&nbsp;Técnico&nbsp;N2&nbsp;(Eklesia)</strong>
+    <br />
+    <strong>Embaixadora&nbsp;Estudantil&nbsp;Google&nbsp;2026</strong>
   </p>
 </div>
 
@@ -15,9 +15,10 @@
 
 ## Sobre Mim
 
-- **Trabalhando em:** sustentação técnica N2, automações e documentação no InnerClass/Eklesia.
+- **Trabalhando em:** suporte técnico N2 (Eklesia) e atualização da documentação do módulo de ajuda para os usuários no sistema.
 - **Aprendendo:** arquitetura de dados, SQL avançado e IA aplicada.
-- **Curiosidade:** 2º lugar no Hackathon InovaAgro (*Giro Seda*) e host do *PapoTech*.
+- **Interesse:** lógica de programação e resolução estruturada de problemas.
+- **Curiosidade:** 2º lugar no Hackathon InovaAgro (*Giro Seda*).
 
 ---
 
@@ -54,12 +55,12 @@
 ## Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gabiimarotti&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br&card_width=450&hide=issues&line_height=24" alt="Estatísticas do GitHub de gabiimarotti" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabiimarotti&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br&card_width=450" alt="Linguagens mais usadas no GitHub por gabiimarotti" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gabiimarotti&show_icons=true&hide_border=true&bg_color=161b22&title_color=ffffff&text_color=e6edf3&icon_color=c9d1d9&ring_color=e6edf3&locale=pt-br&card_width=450&hide=issues&line_height=24" alt="Estatísticas do GitHub de gabiimarotti" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabiimarotti&layout=compact&hide_border=true&bg_color=161b22&title_color=ffffff&text_color=e6edf3&locale=pt-br&card_width=450" alt="Linguagens mais usadas no GitHub por gabiimarotti" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=gabiimarotti&theme=tokyonight&hide_border=true&locale=pt_BR&card_width=912&card_height=165" alt="Sequência de contribuições no GitHub de gabiimarotti" width="99%" />
+  <img src="https://streak-stats.demolab.com/?user=gabiimarotti&hide_border=true&background=161b22&stroke=30363d&ring=e6edf3&fire=e6edf3&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=e6edf3&sideLabels=c9d1d9&dates=8b949e&locale=pt_BR&card_width=912&card_height=165" alt="Sequência de contribuições no GitHub de gabiimarotti" width="99%" />
 </p>
 
 ---
@@ -69,6 +70,7 @@
 | Projeto | Foco & Stack | Descrição |
 | :--- | :--- | :--- |
 | [**FinTrack**](https://github.com/gabiimarotti/FinTrack) | `Java` · `MySQL` | Sistema em Java + MySQL para controle financeiro estruturado com persistência relacional. |
+| [**Elo Cuidado**](https://github.com/gabiimarotti/elo-cuidado) | `Supabase` · `Hackathon` | MVP demonstrativo para busca ativa e continuidade do cuidado em saúde da mulher (Hackathon Tech Girls). |
 | [**sistema_de_salao**](https://github.com/gabiimarotti?tab=repositories) | `MySQL` · `SQL Avançado` | Modelagem e SQL avançado no MySQL, com views mascaradas e rotinas de backup. |
 | [**Giro Seda**](https://github.com/gabiimarotti?tab=repositories) | `Hackathon` · `Inovação` | Projeto premiado com o **2º lugar no Hackathon InovaAgro**. |
 
@@ -78,7 +80,6 @@
 
 <!-- RECENT_ACTIVITY:START -->
 - 🌐 **2026-12-21** — Repositório publicado: [gabiimarotti/elo-cuidado](https://github.com/gabiimarotti/elo-cuidado).
-- 🎙️ **PapoTech:** Produção e condução de conversas sobre engenharia de software, carreira e tecnologia.
 <!-- RECENT_ACTIVITY:END -->
 
 ---
@@ -101,8 +102,8 @@
 
 <div align="center">
   <a href="https://github.com/gabiimarotti">
-    <img src="https://github-trophies.vercel.app/?username=gabiimarotti&theme=tokyonight&no-frame=true&row=1&column=6" alt="Troféus do GitHub de gabiimarotti" />
+    <img src="https://github-trophies.vercel.app/?username=gabiimarotti&theme=nord&no-frame=true&margin-w=8&row=1&column=6" alt="Troféus do GitHub de gabiimarotti" />
   </a>
   <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=gabiimarotti&label=VISITAS&color=7aa2f7&style=for-the-badge" alt="Contador de visitas do perfil gabiimarotti" />
+  <img src="https://komarev.com/ghpvc/?username=gabiimarotti&label=VISITAS&color=4c566a&style=for-the-badge" alt="Contador de visitas do perfil gabiimarotti" />
 </div>
