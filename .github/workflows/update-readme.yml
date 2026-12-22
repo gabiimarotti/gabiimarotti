@@ -1,0 +1,89 @@
+name: Atualizar RPG Status do Perfil
+
+on:
+  schedule:
+    - cron: '0 9 * * *' # Todo dia às 06:00 (BRT)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Atualizar XP/Nível e Daily Log no README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node - <<'EOF'
+          const fs = require('fs');
+
+          async function run() {
+            const username = 'gabiimarotti';
+            const headers = {
+              'User-Agent': 'gabiimarotti-rpg-readme',
+              ...(process.env.GH_TOKEN ? { Authorization: `Bearer ${process.env.GH_TOKEN}` } : {})
+            };
+
+            const [userRes, reposRes] = await Promise.all([
+              fetch(`https://api.github.com/users/${username}`, { headers }),
+              fetch(`https://api.github.com/users/${username}/repos?per_page=100`, { headers })
+            ]);
+
+            if (!userRes.ok || !reposRes.ok) {
+              throw new Error(`Falha na API do GitHub: ${userRes.status} / ${reposRes.status}`);
+            }
+
+            const user = await userRes.json();
+            const repos = await reposRes.json();
+            const stars = repos.reduce((sum, r) => sum + (r.stargazers_count || 0), 0);
+
+            const exp = 5000 + (user.public_repos * 1250) + (stars * 500) + (user.followers * 300);
+            const level = Math.floor(exp / 2500) + 1;
+            const formattedExp = exp.toLocaleString('en-US');
+
+            const statsBlock = [
+              '<!-- RPG-STATS:START -->',
+              `> ⚔️ **Status Atual:** \`Nível ${level}\` · \`EXP: ${formattedExp} XP\` · \`Google Student Ambassador 2026 (Grupo 5)\``,
+              '<!-- RPG-STATS:END -->'
+            ].join('\n');
+
+            const tips = [
+              'Automatize tudo o que você precisar explicar ou executar mais de duas vezes.',
+              'Um bom log de erro vale mais do que dez palpites em produção.',
+              'Modelagem relacional limpa economiza horas de refatoração no backend.',
+              'Documentar um fluxo no suporte N2 evita o mesmo chamado dez vezes.',
+              'Commits atômicos e mensagens claras são o melhor save point do projeto.'
+            ];
+
+            const dayOfYear = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
+            const dailyTip = tips[dayOfYear % tips.length];
+
+            const tipBlock = [
+              '<!-- DAILY-TIP:START -->',
+              `> 💡 **Daily Log:** \`${dailyTip}\``,
+              '<!-- DAILY-TIP:END -->'
+            ].join('\n');
+
+            let readme = fs.readFileSync('README.md', 'utf8');
+            readme = readme.replace(/<!-- RPG-STATS:START -->[\s\S]*?<!-- RPG-STATS:END -->/, statsBlock);
+            readme = readme.replace(/<!-- DAILY-TIP:START -->[\s\S]*?<!-- DAILY-TIP:END -->/, tipBlock);
+            fs.writeFileSync('README.md', readme, 'utf8');
+          }
+
+          run().catch((err) => {
+            console.error(err);
+            process.exit(1);
+          });
+          EOF
+
+      - name: Commit e push das alterações
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "chore: atualizar XP RPG e Daily Log" && git push)
