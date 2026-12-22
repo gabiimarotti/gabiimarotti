@@ -1,6 +1,6 @@
 <div align="center">
   <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/title-light.svg" /><img src="./assets/title-dark.svg" alt="BEM-VINDO AO MEU PERFIL!" height="66" /></picture>&nbsp;<img src="./assets/puppy.gif" alt="Cachorrinho em pixel art animado" height="60" /></p>
-
+---
   <p>
     Estudante de Engenharia de Software (UniCesumar) &nbsp;|&nbsp; Suporte&nbsp;Técnico&nbsp;N2&nbsp;(Eklesia)
     <br />
