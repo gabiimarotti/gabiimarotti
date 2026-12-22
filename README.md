@@ -1,12 +1,15 @@
-<img align="right" src="./assets/welcome.gif" alt="Ilustração animada em pixel art de Gabriela Marotti programando" width="140" />
+<div align="center">
+  <h1>
+    <strong>BEM-VINDO AO MEU PERFIL!</strong>
+    <img src="./assets/puppy.gif" alt="Cachorrinho em pixel art animado" width="52" />
+  </h1>
 
-# BEM-VINDO AO MEU PERFIL!
-
-**Estudante de Engenharia de Software (UniCesumar)** | **Suporte Técnico N2 (InnerClass/Eklesia)** | **Embaixadora Estudantil Google 2026**
-
-Foco em **Backend**, **Dados**, **CLI**, **Automação**, **IA aplicada** e **Engenharia de Software**.
-
-<br clear="right" />
+  <p>
+    <sub>
+      Estudante de Engenharia de Software (UniCesumar) &nbsp;|&nbsp; Suporte Técnico N2 (InnerClass/Eklesia) &nbsp;|&nbsp; Embaixadora Estudantil Google 2026
+    </sub>
+  </p>
+</div>
 
 ---
 
