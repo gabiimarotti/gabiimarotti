@@ -68,7 +68,7 @@
 | :--- | :--- | :--- |
 | [**FinTrack**](https://github.com/gabiimarotti/FinTrack) | `Java` · `MySQL` | Sistema em Java + MySQL para controle financeiro estruturado com persistência relacional. |
 | [**Elo Cuidado**](https://github.com/gabiimarotti/elo-cuidado) | `Supabase` · `Hackathon` | MVP demonstrativo para busca ativa e continuidade do cuidado em saúde da mulher (Hackathon Tech Girls). |
-| [**sistema_de_salao**](https://github.com/gabiimarotti?tab=repositories) | `MySQL` · `SQL Avançado` | Modelagem e SQL avançado no MySQL, com views mascaradas e rotinas de backup. |
+| [**sistema_de_salao**](https://github.com/gabiimarotti/sistema_de_salao) | `MySQL` · `SQL Avançado` | Modelagem e SQL avançado no MySQL, com views mascaradas e rotinas de backup. |
 | [**Giro Seda**](https://github.com/gabiimarotti/giro-seda) | `Hackathon` · `Inovação` | Projeto premiado com o **2º lugar no Hackathon InovaAgro**. |
 
 ---
