@@ -52,8 +52,8 @@
 ## Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gabiimarotti&show_icons=true&hide_border=true&bg_color=161b22&title_color=ffffff&text_color=e6edf3&icon_color=c9d1d9&ring_color=e6edf3&locale=pt-br&card_width=450&hide=issues&line_height=24" alt="Estatísticas do GitHub de gabiimarotti" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabiimarotti&layout=compact&hide_border=true&bg_color=161b22&title_color=ffffff&text_color=e6edf3&locale=pt-br&card_width=450" alt="Linguagens mais usadas no GitHub por gabiimarotti" width="49%" />
+  <img src="./assets/stats.svg" alt="Estatísticas do GitHub de gabiimarotti" width="49%" />
+  <img src="./assets/top-langs.svg" alt="Linguagens mais usadas no GitHub por gabiimarotti" width="49%" />
 </p>
 
 <p align="center">

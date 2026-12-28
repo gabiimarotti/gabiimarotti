@@ -94,12 +94,30 @@ jobs:
           });
           EOF
 
+      - name: Gerar card de Estatísticas do GitHub
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=gabiimarotti&show_icons=true&hide_border=true&bg_color=161b22&title_color=ffffff&text_color=e6edf3&icon_color=c9d1d9&ring_color=e6edf3&locale=pt-br&card_width=450&hide=issues&line_height=24
+          path: assets/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Gerar card de Linguagens mais usadas
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=gabiimarotti&layout=compact&hide_border=true&bg_color=161b22&title_color=ffffff&text_color=e6edf3&locale=pt-br&card_width=450
+          path: assets/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
       - name: Commit e push das atualizações no README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || (git commit -m "chore: atualizar atividade recente no README" && git push)
+          git add README.md assets/stats.svg assets/top-langs.svg
+          git diff --cached --quiet || (git commit -m "chore: atualizar estatisticas e atividade recente no README" && git push)
 
   generate-snake:
     runs-on: ubuntu-latest
