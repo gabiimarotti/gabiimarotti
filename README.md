@@ -76,9 +76,10 @@
 ## Atividade Recente
 
 <!-- RECENT_ACTIVITY:START -->
+- 🔧 **2026-12-29** — Contribuição em [gabiimarotti/fintrack](https://github.com/gabiimarotti/fintrack) (1 commit).
+- 🔧 **2026-12-28** — Contribuição em [gabiimarotti/giro-seda](https://github.com/gabiimarotti/giro-seda) (1 commit).
+- 🔀 **2026-12-29** — PR (merged) em [gabiimarotti/fintrack](https://github.com/gabiimarotti/fintrack).
 - 🔧 **2026-12-22** — Contribuição em [gabiimarotti/gabiimarotti](https://github.com/gabiimarotti/gabiimarotti) (1 commit).
-- 🔧 **2026-12-21** — Contribuição em [gabiimarotti/elo-cuidado](https://github.com/gabiimarotti/elo-cuidado) (1 commit).
-- 🌐 **2026-12-21** — Repositório publicado: [gabiimarotti/elo-cuidado](https://github.com/gabiimarotti/elo-cuidado).
 <!-- RECENT_ACTIVITY:END -->
 
 ---
