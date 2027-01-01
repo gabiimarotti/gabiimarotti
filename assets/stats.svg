@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Estat&#237;sticas do GitHub de Gabriela Marotti, Rank: C</title>
+        <title id="titleId">Estat&#237;sticas do GitHub de Gabriela Marotti, Rank: C+</title>
         <desc id="descId">Total de estrelas: 0, Total de Commits  (Ano passado) : 99, Total de PRs: 15, Contribuiu para (ano passado): 1</desc>
         <style>
           .header {
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 220.16778946781983;
+        stroke-dashoffset: 219.5553932390499;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          C
+          C+
         </text>
       
         </g>
